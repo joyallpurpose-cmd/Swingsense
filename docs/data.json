@@ -87353,16 +87353,680 @@
       "invalidBelow": 160.4,
       "status": "WATCH",
       "marketMood": "Neutral"
+    },
+    {
+      "id": "MEESHO-2026-12-24",
+      "date": "2026-12-24",
+      "symbol": "MEESHO",
+      "companyName": "Meesho Ltd.",
+      "sector": "Consumer Services",
+      "closePrice": 266.5,
+      "buyZone": "263.8 - 269.2",
+      "stopLoss": 253.19,
+      "target": 316.29,
+      "target1": 316.29,
+      "target2": 346.16,
+      "riskReward": 3.74,
+      "target1Pct": 18.7,
+      "potentialPct": 29.9,
+      "resistance": 278.45,
+      "distToResistancePct": 4.48,
+      "horizon": "1m",
+      "horizonLabel": "1 month",
+      "maxHoldDays": 22,
+      "holdingPeriod": "1 month",
+      "breakoutScore": 98,
+      "confidenceScore": 98,
+      "stars": 5,
+      "gradeLabel": "A+",
+      "rsRank": 93.0,
+      "summary": "A+ (98/100): trading 4.5% below its pivot Rs278.4 after a 31-day base. Volume 0.2x average (P4), delivery 46%, RS Rank 93, weekly and daily trends aligned. About 29.9% upside to T2 at 3.74:1 risk-reward over 1 month.",
+      "scoreBreakdown": [
+        {
+          "label": "RS Rank 93 - market leader",
+          "points": 18.0,
+          "max": 18
+        },
+        {
+          "label": "EMA20 > EMA50 > EMA200 aligned",
+          "points": 15.0,
+          "max": 15
+        },
+        {
+          "label": "Weekly trend aligned (10>30 wEMA)",
+          "points": 12.0,
+          "max": 12
+        },
+        {
+          "label": "At/near new 52w high (96%)",
+          "points": 12.0,
+          "max": 12
+        },
+        {
+          "label": "Accumulation: OBV rising, above anchored VWAP",
+          "points": 8.4,
+          "max": 12
+        },
+        {
+          "label": "Sector among market leaders",
+          "points": 10.0,
+          "max": 10
+        },
+        {
+          "label": "Higher highs + higher lows structure",
+          "points": 8.0,
+          "max": 8
+        },
+        {
+          "label": "VCP: contractions 12%->11%->6%, 31d base",
+          "points": 4.5,
+          "max": 5
+        },
+        {
+          "label": "RSI 57 in sweet spot",
+          "points": 4.0,
+          "max": 4
+        },
+        {
+          "label": "Delivery 46%",
+          "points": 4.0,
+          "max": 4
+        },
+        {
+          "label": "Pattern: NR7",
+          "points": 2,
+          "max": 2
+        }
+      ],
+      "riskRating": "Medium",
+      "grade": "B",
+      "failedFilters": [
+        "MACD not bullish or improving",
+        "volume below 1.5x average"
+      ],
+      "aiExplanation": "RS Rank 93 - market leader\nEMA20 > EMA50 > EMA200 aligned\nWeekly trend aligned (10>30 wEMA)\nAt/near new 52w high (96%)\nAccumulation: OBV rising, above anchored VWAP\nSector among market leaders\nHigher highs + higher lows structure\nVCP: contractions 12%->11%->6%, 31d base\nRSI 57 in sweet spot\nDelivery 46%\nPattern: NR7",
+      "watchUntil": "2027-01-04",
+      "triggerAbove": 278.45,
+      "invalidBelow": 253.19,
+      "status": "WATCH",
+      "marketMood": "Bearish"
+    },
+    {
+      "id": "PPLPHARMA-2026-12-24",
+      "date": "2026-12-24",
+      "symbol": "PPLPHARMA",
+      "companyName": "Piramal Pharma Ltd.",
+      "sector": "Healthcare",
+      "closePrice": 271.21,
+      "buyZone": "268.5 - 273.9",
+      "stopLoss": 246.84,
+      "target": 311.83,
+      "target1": 311.83,
+      "target2": 336.2,
+      "riskReward": 1.67,
+      "target1Pct": 15.0,
+      "potentialPct": 24.0,
+      "resistance": 276.4,
+      "distToResistancePct": 1.91,
+      "horizon": "1m",
+      "horizonLabel": "1 month",
+      "maxHoldDays": 22,
+      "holdingPeriod": "1 month",
+      "breakoutScore": 96,
+      "confidenceScore": 96,
+      "stars": 5,
+      "gradeLabel": "A+",
+      "rsRank": 97.0,
+      "summary": "A+ (96/100): trading 1.9% below its pivot Rs276.4 after a 17-day base. Volume 0.4x average (P14), delivery 45%, RS Rank 97, weekly and daily trends aligned. About 24.0% upside to T2 at 1.67:1 risk-reward over 1 month.",
+      "scoreBreakdown": [
+        {
+          "label": "RS Rank 97 - market leader",
+          "points": 18.0,
+          "max": 18
+        },
+        {
+          "label": "EMA20 > EMA50 > EMA200 aligned",
+          "points": 15.0,
+          "max": 15
+        },
+        {
+          "label": "Weekly trend aligned (10>30 wEMA)",
+          "points": 12.0,
+          "max": 12
+        },
+        {
+          "label": "At/near new 52w high (98%)",
+          "points": 12.0,
+          "max": 12
+        },
+        {
+          "label": "Accumulation: OBV rising, CMF positive, above anchored VWAP",
+          "points": 12.0,
+          "max": 12
+        },
+        {
+          "label": "Sector among market leaders",
+          "points": 10.0,
+          "max": 10
+        },
+        {
+          "label": "Higher highs + higher lows structure",
+          "points": 8.0,
+          "max": 8
+        },
+        {
+          "label": "VCP: contractions 21%->17%->9%, 17d base",
+          "points": 2.2,
+          "max": 5
+        },
+        {
+          "label": "RSI 66 in sweet spot",
+          "points": 4.0,
+          "max": 4
+        },
+        {
+          "label": "Delivery 45%",
+          "points": 2.4,
+          "max": 4
+        }
+      ],
+      "riskRating": "Medium",
+      "grade": "B",
+      "failedFilters": [
+        "volume below 1.5x average"
+      ],
+      "aiExplanation": "Within 1.9% of 20d resistance Rs276.4\nRS Rank 97 - market leader\nEMA20 > EMA50 > EMA200 aligned\nWeekly trend aligned (10>30 wEMA)\nAt/near new 52w high (98%)\nAccumulation: OBV rising, CMF positive, above anchored VWAP\nSector among market leaders\nHigher highs + higher lows structure\nVCP: contractions 21%->17%->9%, 17d base\nRSI 66 in sweet spot\nDelivery 45%",
+      "watchUntil": "2027-01-04",
+      "triggerAbove": 276.4,
+      "invalidBelow": 246.84,
+      "status": "WATCH",
+      "marketMood": "Bearish"
+    },
+    {
+      "id": "GROWW-2026-12-24",
+      "date": "2026-12-24",
+      "symbol": "GROWW",
+      "companyName": "Billionbrains Garage Ventures Ltd.",
+      "sector": "Financial Services",
+      "closePrice": 239.82,
+      "buyZone": "237.4 - 242.2",
+      "stopLoss": 223.15,
+      "target": 276.43,
+      "target1": 276.43,
+      "target2": 298.4,
+      "riskReward": 2.2,
+      "target1Pct": 15.3,
+      "potentialPct": 24.4,
+      "resistance": 247.64,
+      "distToResistancePct": 3.26,
+      "horizon": "1m",
+      "horizonLabel": "1 month",
+      "maxHoldDays": 22,
+      "holdingPeriod": "1 month",
+      "breakoutScore": 90,
+      "confidenceScore": 90,
+      "stars": 5,
+      "gradeLabel": "A+",
+      "rsRank": 93.0,
+      "summary": "A+ (90/100): trading 3.3% below its pivot Rs247.6 after a 33-day base. Volume 0.3x average (P1), delivery 39%, RS Rank 93, weekly and daily trends aligned. About 24.4% upside to T2 at 2.2:1 risk-reward over 1 month.",
+      "scoreBreakdown": [
+        {
+          "label": "RS Rank 93 - market leader",
+          "points": 18.0,
+          "max": 18
+        },
+        {
+          "label": "EMA20 > EMA50 > EMA200 aligned",
+          "points": 15.0,
+          "max": 15
+        },
+        {
+          "label": "Weekly trend aligned (10>30 wEMA)",
+          "points": 12.0,
+          "max": 12
+        },
+        {
+          "label": "At/near new 52w high (97%)",
+          "points": 12.0,
+          "max": 12
+        },
+        {
+          "label": "Accumulation: OBV rising, CMF positive, above anchored VWAP",
+          "points": 12.0,
+          "max": 12
+        },
+        {
+          "label": "Sector not leading",
+          "points": 0.0,
+          "max": 10
+        },
+        {
+          "label": "Higher highs + higher lows structure",
+          "points": 8.0,
+          "max": 8
+        },
+        {
+          "label": "VCP: contractions 14%->12%->7%, 33d base",
+          "points": 4.5,
+          "max": 5
+        },
+        {
+          "label": "RSI 59 in sweet spot",
+          "points": 4.0,
+          "max": 4
+        },
+        {
+          "label": "Delivery 39%",
+          "points": 2.4,
+          "max": 4
+        },
+        {
+          "label": "Pattern: NR7",
+          "points": 2,
+          "max": 2
+        }
+      ],
+      "riskRating": "Medium",
+      "grade": "B",
+      "failedFilters": [
+        "MACD not bullish or improving",
+        "volume below 1.5x average"
+      ],
+      "aiExplanation": "RS Rank 93 - market leader\nEMA20 > EMA50 > EMA200 aligned\nWeekly trend aligned (10>30 wEMA)\nAt/near new 52w high (97%)\nAccumulation: OBV rising, CMF positive, above anchored VWAP\nHigher highs + higher lows structure\nVCP: contractions 14%->12%->7%, 33d base\nRSI 59 in sweet spot\nDelivery 39%\nPattern: NR7",
+      "watchUntil": "2027-01-04",
+      "triggerAbove": 247.64,
+      "invalidBelow": 223.15,
+      "status": "WATCH",
+      "marketMood": "Bearish"
+    },
+    {
+      "id": "URBANCO-2026-12-24",
+      "date": "2026-12-24",
+      "symbol": "URBANCO",
+      "companyName": "Urban Company Ltd.",
+      "sector": "Consumer Services",
+      "closePrice": 200.67,
+      "buyZone": "198.7 - 202.7",
+      "stopLoss": 182.43,
+      "target": 244.03,
+      "target1": 244.03,
+      "target2": 270.04,
+      "riskReward": 2.38,
+      "target1Pct": 21.6,
+      "potentialPct": 34.6,
+      "resistance": 208.9,
+      "distToResistancePct": 4.1,
+      "horizon": "1m",
+      "horizonLabel": "1 month",
+      "maxHoldDays": 22,
+      "holdingPeriod": "1 month",
+      "breakoutScore": 90,
+      "confidenceScore": 90,
+      "stars": 5,
+      "gradeLabel": "A+",
+      "rsRank": 96.0,
+      "summary": "A+ (90/100): trading 4.1% below its pivot Rs208.9 after a 17-day base. Volume 0.2x average (P22), delivery 38%, RS Rank 96, weekly and daily trends aligned. About 34.6% upside to T2 at 2.38:1 risk-reward over 1 month.",
+      "scoreBreakdown": [
+        {
+          "label": "RS Rank 96 - market leader",
+          "points": 18.0,
+          "max": 18
+        },
+        {
+          "label": "EMA20 > EMA50 > EMA200 aligned",
+          "points": 15.0,
+          "max": 15
+        },
+        {
+          "label": "Weekly trend aligned (10>30 wEMA)",
+          "points": 12.0,
+          "max": 12
+        },
+        {
+          "label": "At/near new 52w high (96%)",
+          "points": 12.0,
+          "max": 12
+        },
+        {
+          "label": "Accumulation: OBV rising, CMF positive, above anchored VWAP",
+          "points": 12.0,
+          "max": 12
+        },
+        {
+          "label": "Sector among market leaders",
+          "points": 10.0,
+          "max": 10
+        },
+        {
+          "label": "No HH/HL structure",
+          "points": 0.0,
+          "max": 8
+        },
+        {
+          "label": "VCP: contractions 24%->23%->11%, 17d base",
+          "points": 2.2,
+          "max": 5
+        },
+        {
+          "label": "RSI 61 in sweet spot",
+          "points": 4.0,
+          "max": 4
+        },
+        {
+          "label": "Delivery 38%",
+          "points": 2.4,
+          "max": 4
+        },
+        {
+          "label": "Pattern: Inside bar",
+          "points": 2,
+          "max": 2
+        }
+      ],
+      "riskRating": "High",
+      "grade": "B",
+      "failedFilters": [
+        "volume below 1.5x average"
+      ],
+      "aiExplanation": "RS Rank 96 - market leader\nEMA20 > EMA50 > EMA200 aligned\nWeekly trend aligned (10>30 wEMA)\nAt/near new 52w high (96%)\nAccumulation: OBV rising, CMF positive, above anchored VWAP\nSector among market leaders\nVCP: contractions 24%->23%->11%, 17d base\nRSI 61 in sweet spot\nDelivery 38%\nPattern: Inside bar",
+      "watchUntil": "2027-01-04",
+      "triggerAbove": 208.9,
+      "invalidBelow": 182.43,
+      "status": "WATCH",
+      "marketMood": "Bearish"
+    },
+    {
+      "id": "BELRISE-2026-12-24",
+      "date": "2026-12-24",
+      "symbol": "BELRISE",
+      "companyName": "Belrise Industries Ltd.",
+      "sector": "Automobile and Auto Components",
+      "closePrice": 294.64,
+      "buyZone": "291.7 - 297.6",
+      "stopLoss": 262.61,
+      "target": 348.02,
+      "target1": 348.02,
+      "target2": 380.04,
+      "riskReward": 1.67,
+      "target1Pct": 18.1,
+      "potentialPct": 29.0,
+      "resistance": 288.6,
+      "distToResistancePct": -2.05,
+      "horizon": "1m",
+      "horizonLabel": "1 month",
+      "maxHoldDays": 22,
+      "holdingPeriod": "1 month",
+      "breakoutScore": 87,
+      "confidenceScore": 87,
+      "stars": 4,
+      "gradeLabel": "A",
+      "rsRank": 92.0,
+      "summary": "A (87/100): trading 2.0% above its pivot. Volume 1.4x average (P98), delivery 17%, RS Rank 92, weekly and daily trends aligned. About 29.0% upside to T2 at 1.67:1 risk-reward over 1 month.",
+      "scoreBreakdown": [
+        {
+          "label": "RS Rank 92 - market leader",
+          "points": 18.0,
+          "max": 18
+        },
+        {
+          "label": "EMA20 > EMA50 > EMA200 aligned",
+          "points": 15.0,
+          "max": 15
+        },
+        {
+          "label": "Weekly trend aligned (10>30 wEMA)",
+          "points": 12.0,
+          "max": 12
+        },
+        {
+          "label": "At/near new 52w high (102%)",
+          "points": 12.0,
+          "max": 12
+        },
+        {
+          "label": "Accumulation: OBV rising, CMF positive, above anchored VWAP",
+          "points": 12.0,
+          "max": 12
+        },
+        {
+          "label": "Sector among market leaders",
+          "points": 10.0,
+          "max": 10
+        },
+        {
+          "label": "Higher highs + higher lows structure",
+          "points": 8.0,
+          "max": 8
+        },
+        {
+          "label": "No contraction pattern (25/19/19%)",
+          "points": 0.0,
+          "max": 5
+        },
+        {
+          "label": "RSI 84 outside range",
+          "points": 0.0,
+          "max": 4
+        },
+        {
+          "label": "Delivery only 17%",
+          "points": 0.0,
+          "max": 4
+        }
+      ],
+      "riskRating": "Medium",
+      "grade": "B",
+      "failedFilters": [
+        "RSI 84 outside 50-70",
+        "volume below 1.5x average",
+        "delivery 17% below 35%"
+      ],
+      "aiExplanation": "Broke 20d resistance Rs288.6\nRS Rank 92 - market leader\nEMA20 > EMA50 > EMA200 aligned\nWeekly trend aligned (10>30 wEMA)\nAt/near new 52w high (102%)\nAccumulation: OBV rising, CMF positive, above anchored VWAP\nSector among market leaders\nHigher highs + higher lows structure",
+      "watchUntil": "2027-01-04",
+      "triggerAbove": 294.64,
+      "invalidBelow": 262.61,
+      "status": "WATCH",
+      "marketMood": "Bearish"
+    },
+    {
+      "id": "PWL-2026-12-24",
+      "date": "2026-12-24",
+      "symbol": "PWL",
+      "companyName": "Physicswallah Ltd.",
+      "sector": "Consumer Services",
+      "closePrice": 143.14,
+      "buyZone": "141.7 - 144.6",
+      "stopLoss": 133.06,
+      "target": 170.71,
+      "target1": 170.71,
+      "target2": 187.26,
+      "riskReward": 2.74,
+      "target1Pct": 19.3,
+      "potentialPct": 30.8,
+      "resistance": 150.77,
+      "distToResistancePct": 5.33,
+      "horizon": "1m",
+      "horizonLabel": "1 month",
+      "maxHoldDays": 22,
+      "holdingPeriod": "1 month",
+      "breakoutScore": 79,
+      "confidenceScore": 79,
+      "stars": 3,
+      "gradeLabel": "B",
+      "rsRank": 77.0,
+      "summary": "B (79/100): trading 5.3% below its pivot Rs150.8 after a 25-day base. Volume 0.3x average (P4), delivery 34%, RS Rank 77, weekly and daily trends aligned. About 30.8% upside to T2 at 2.74:1 risk-reward over 1 month.",
+      "scoreBreakdown": [
+        {
+          "label": "RS Rank 77",
+          "points": 9.0,
+          "max": 18
+        },
+        {
+          "label": "EMA20 > EMA50 > EMA200 aligned",
+          "points": 15.0,
+          "max": 15
+        },
+        {
+          "label": "Weekly trend aligned (10>30 wEMA)",
+          "points": 12.0,
+          "max": 12
+        },
+        {
+          "label": "90% of 52w high",
+          "points": 3.6,
+          "max": 12
+        },
+        {
+          "label": "Accumulation: OBV rising, CMF positive, above anchored VWAP",
+          "points": 12.0,
+          "max": 12
+        },
+        {
+          "label": "Sector among market leaders",
+          "points": 10.0,
+          "max": 10
+        },
+        {
+          "label": "Higher highs + higher lows structure",
+          "points": 8.0,
+          "max": 8
+        },
+        {
+          "label": "VCP: contractions 17%->14%->9%, 25d base",
+          "points": 3.0,
+          "max": 5
+        },
+        {
+          "label": "RSI 54 in sweet spot",
+          "points": 4.0,
+          "max": 4
+        },
+        {
+          "label": "Delivery only 34%",
+          "points": 0.0,
+          "max": 4
+        },
+        {
+          "label": "Pattern: Inside bar",
+          "points": 2,
+          "max": 2
+        }
+      ],
+      "riskRating": "Medium",
+      "grade": "B",
+      "failedFilters": [
+        "MACD not bullish or improving",
+        "volume below 1.5x average",
+        "delivery 34% below 35%"
+      ],
+      "aiExplanation": "RS Rank 77\nEMA20 > EMA50 > EMA200 aligned\nWeekly trend aligned (10>30 wEMA)\n90% of 52w high\nAccumulation: OBV rising, CMF positive, above anchored VWAP\nSector among market leaders\nHigher highs + higher lows structure\nVCP: contractions 17%->14%->9%, 25d base\nRSI 54 in sweet spot\nPattern: Inside bar",
+      "watchUntil": "2027-01-04",
+      "triggerAbove": 150.77,
+      "invalidBelow": 133.06,
+      "status": "WATCH",
+      "marketMood": "Bearish"
+    },
+    {
+      "id": "ITCHOTELS-2026-12-24",
+      "date": "2026-12-24",
+      "symbol": "ITCHOTELS",
+      "companyName": "ITC Hotels Ltd.",
+      "sector": "Consumer Services",
+      "closePrice": 195.81,
+      "buyZone": "193.9 - 197.8",
+      "stopLoss": 191.54,
+      "target": 223.44,
+      "target1": 223.44,
+      "target2": 240.02,
+      "riskReward": 6.47,
+      "target1Pct": 14.1,
+      "potentialPct": 22.6,
+      "resistance": 207.35,
+      "distToResistancePct": 5.89,
+      "horizon": "1m",
+      "horizonLabel": "1 month",
+      "maxHoldDays": 22,
+      "holdingPeriod": "1 month",
+      "breakoutScore": 76,
+      "confidenceScore": 76,
+      "stars": 3,
+      "gradeLabel": "B",
+      "rsRank": 79.0,
+      "summary": "B (76/100): trading 5.9% below its pivot Rs207.3 after a 25-day base. Volume 0.2x average (P50), delivery 61%, RS Rank 79, weekly and daily trends aligned. About 22.6% upside to T2 at 6.47:1 risk-reward over 1 month.",
+      "scoreBreakdown": [
+        {
+          "label": "RS Rank 79",
+          "points": 9.0,
+          "max": 18
+        },
+        {
+          "label": "EMA20 above EMA50",
+          "points": 9.0,
+          "max": 15
+        },
+        {
+          "label": "Weekly trend aligned (10>30 wEMA)",
+          "points": 12.0,
+          "max": 12
+        },
+        {
+          "label": "Near 52w high (94%)",
+          "points": 7.2,
+          "max": 12
+        },
+        {
+          "label": "Accumulation: OBV rising, above anchored VWAP",
+          "points": 8.4,
+          "max": 12
+        },
+        {
+          "label": "Sector among market leaders",
+          "points": 10.0,
+          "max": 10
+        },
+        {
+          "label": "Higher highs + higher lows structure",
+          "points": 8.0,
+          "max": 8
+        },
+        {
+          "label": "VCP: contractions 18%->12%->7%, 25d base",
+          "points": 4.5,
+          "max": 5
+        },
+        {
+          "label": "RSI 54 in sweet spot",
+          "points": 4.0,
+          "max": 4
+        },
+        {
+          "label": "Delivery 61%",
+          "points": 4.0,
+          "max": 4
+        }
+      ],
+      "riskRating": "Medium",
+      "grade": "B",
+      "failedFilters": [
+        "MACD not bullish or improving",
+        "volume below 1.5x average"
+      ],
+      "aiExplanation": "RS Rank 79\nEMA20 above EMA50\nWeekly trend aligned (10>30 wEMA)\nNear 52w high (94%)\nAccumulation: OBV rising, above anchored VWAP\nSector among market leaders\nHigher highs + higher lows structure\nVCP: contractions 18%->12%->7%, 25d base\nRSI 54 in sweet spot\nDelivery 61%",
+      "watchUntil": "2027-01-04",
+      "triggerAbove": 207.35,
+      "invalidBelow": 191.54,
+      "status": "WATCH",
+      "marketMood": "Bearish"
     }
   ],
   "lastScan": {
-    "date": "2026-12-23",
-    "mood": "Neutral",
+    "date": "2026-12-24",
+    "mood": "Bearish",
     "aiTokens": null,
     "passed": 0,
-    "shown": 9,
+    "shown": 7,
     "topSector": "Healthcare",
     "weakSector": "Construction Materials",
-    "at": "2026-12-23T19:31:51"
+    "at": "2026-12-24T19:28:53"
   }
 }
